@@ -8,7 +8,7 @@ You just need to create this file in smarty's plugin folder.
      * Smarty plugin
      */
 
-    function **smarty_function_urls**($params, $template)
+    function smarty_function_urls($params, $template)
     {
          if (!function_exists('current_url')) {
             //return error message in case we can't get CI instance
