@@ -1,4 +1,4 @@
-# Installion
+# Install
 
 You just need to create this file in smarty's plugin folder.
 
